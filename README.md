@@ -1,6 +1,3 @@
-<img align="right" src="https://github-readme-stats.vercel.app/api?username=nurlanov-zh&show_icons=true&theme=transparent&hide_title=true&hide_rank=true" alt="stat" />
-<!-- <img align="right" src="https://komarev.com/ghpvc/?username=nurlanov-zh" alt="nurlanov-zh" /> -->
-
 # Zhakshylyk Nurlanov
 
 ### *Ph.D. Student*
